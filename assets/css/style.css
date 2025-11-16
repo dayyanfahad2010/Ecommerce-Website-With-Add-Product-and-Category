@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main-nav{
+    width: 80%; 
+    margin:10px auto;
+    border-radius: 20px;
+}
+.main-flex{
+    display: flex;
+    width: 80%;
+    margin: 50px auto;
+    align-items: center;
+    justify-content: center; 
+}
+.sub-div{
+    flex-basis: 45%;
+}
+.sub-div h1{
+    font-size: 40px;
+    font-weight: 700;
+    word-spacing: 5px;
+}
+.sub-div p{
+    font-size: 16px;
+    margin: 20px 0;
+}
+.sub-div button{
+    padding: 10px 15px ;
+    border-radius: 5px;
+    font-size: 12px;
+    transition: transform 1.4s ease-in-out;
+}
+.sub-div button:hover{
+    transform: scale(1.2);
+}
+.sub-div button img{
+    width: 20px;
+}
+.img-div{
+    margin-left: 40px;
+}
+.categories{
+    width: 80%;
+    margin: 30px auto;
+}
+.categories h1{
+    margin: 10px 20px;
+    font-size: 35px;
+    font-weight: 700;
+}
+#categories{
+    display: flex;
+    flex-wrap: wrap;
+}
+.categoryDiv{
+    margin: 20px ;
+    width: 100px;
+    border-radius: 10px;
+    background-color: bisque;
+    border: 2px solid rgba(0,0,0,0.2);
+    padding: 10px;
+    transition: transform 1.5s ease;
+}
+.categoryDiv:hover{
+    transform: scale(1.2);
+}
+.categoryDiv img{
+    width: 100%;
+}
+.categoryDiv p{
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+}
+.products{
+    width: 80%;
+    margin: 50px auto;
+}
+#products{
+    display: flex;
+    flex-wrap: wrap;
+}
+.flex{
+    display: flex;
+    position: relative;
+}
+.flex button{
+    margin-left: 40px;
+    padding: 0px 15px;
+    position: absolute;
+    right: 40px;
+    border-radius: 10px;
+    height: 50px;
+}
+.products h1{
+    margin: 20px;
+    font-size: 35px;
+    font-weight: 700;
+}
+.productDiv{
+    min-width: 200px;
+    max-width: 300px;
+    padding: 20px;
+    margin: 20px 20px;
+    border: 2px solid gray;
+    background-color: bisque;
+    border-radius: 20px;
+    transition: transform 1.5s ease;
+}
+.productDiv img{
+    width: 100%;
+}
+.productDiv p{
+    margin: 10px 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+.productDiv:hover{
+    transform: translateY(-20px);
+}
+.category-form,.product-main{
+    width: 60%;
+    margin: 100px auto;
+}
+form input ,textarea,select{
+    width: 70%;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin: 15px 0;
+}
+form button{
+    padding: 15px 25px;
+    border-radius: 20px;
+    background-color: cornsilk;
+    border: 2px solid rgb(253, 236, 167);
+    transition: transform 1.4s ease;
+}
+form button:hover{
+    transform: scale(1.2);
+}
